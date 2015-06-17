@@ -33,3 +33,4 @@ node_modules
 # Cordova projects
 platforms
 plugins
+config.bat
